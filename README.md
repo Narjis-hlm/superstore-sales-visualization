@@ -34,8 +34,8 @@ Sample Superstore (9 994 lignes, 21 colonnes, 2014-2017), disponible sur Kaggle.
 
 ## Équipe
 - [Narjis HLIMI](https://github.com/TON_COMPTE) — régions, carte, dashboard
-- [Zineb NOM](LIEN_GITHUB) — préparation des données, KPI, évolution des ventes
-- [Houda NOM](LIEN_GITHUB) — catégories, remises, sous-catégories
+- [Zineb AIT ELHABTI]. — préparation des données, KPI, évolution des ventes
+- [Houda KRABATOU]. — catégories, remises, sous-catégories
 
 ## Technologies
 Python, pandas, Matplotlib, Seaborn, Plotly, ipywidgets, Google Colab.
